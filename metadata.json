@@ -1,0 +1,5 @@
+{
+  "name": "Veo AI Video Creator",
+  "description": "Generate high-quality videos from text prompts using Google's Veo AI model.",
+  "requestFramePermissions": []
+}
